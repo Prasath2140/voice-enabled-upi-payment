@@ -1,0 +1,41 @@
+{
+  "balance": 4300,
+  "contacts": [
+    {
+      "name": "Ramesh",
+      "mobile": "9999999999",
+      "upi": "ramesh@upi"
+    },
+    {
+      "name": "Sita",
+      "mobile": "8888888888",
+      "upi": "sita@upi"
+    },
+    {
+      "name": "prasad",
+      "mobile": "9360016883",
+      "upi": "sprasath"
+    },
+    {
+      "name": "anbu",
+      "mobile": "9360016883",
+      "upi": "pp2283323@gmail.com"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1760501149612,
+      "sender": "You",
+      "receiver": "prasad",
+      "amount": 200,
+      "date": 1760501149612
+    },
+    {
+      "id": 1760523836282,
+      "sender": "You",
+      "receiver": "Ramesh",
+      "amount": 500,
+      "date": 1760523836282
+    }
+  ]
+}
